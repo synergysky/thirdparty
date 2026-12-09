@@ -1,5 +1,5 @@
 
-rnd/connect_universal, distro: rhel 9.9, tag: 34.07.419
+rnd/connect_universal, distro: rhel 9.9, tag: 34.07.420
 
 GeoCoordinate.NetStandard1 [] (1.0.1) (dotnet)
 ansible [ansible-core, ansible] (2.22.1, 15.1.0) (python)
