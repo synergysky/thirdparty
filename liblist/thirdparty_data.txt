@@ -1,11 +1,11 @@
 
-rnd/data_container, distro: rhel 9.9, tag: 34.08.442
+rnd/data_container, distro: rhel 9.9, tag: 34.08.449
 
 GeoCoordinate.NetStandard1 [] (1.0.1) (dotnet)
 subscription [subscription-manager, subscription-manager-rhsm-certificates] (1.29.55, 20220623-1.el9, 1.29.55-1.el9) (python, os)
 rdfind [] (1.4.1-7.el9) (os)
 systemd [systemd-rpm-macros, systemd-python, systemd-pam, systemd-libs, systemd] (252-79.el9_9.1, 234) (os, python)
-Microsoft [Microsoft.Exchange.WebServices.NETStandard, Microsoft.Graph.Beta, Microsoft.IO.RecyclableMemoryStream, Microsoft.Kiota.Serialization.Text, Microsoft.Kiota.Serialization.Multipart, Microsoft.Kiota.Serialization.Json, Microsoft.Kiota.Serialization.Form, Microsoft.Kiota.Http.HttpClientLibrary, Microsoft.Kiota.Authentication.Azure, Microsoft.Kiota.Abstractions, Microsoft.IdentityModel.Validators, Microsoft.IdentityModel.Tokens, Microsoft.IdentityModel.Protocols.OpenIdConnect, Microsoft.IdentityModel.Protocols, Microsoft.IdentityModel.Logging, Microsoft.IdentityModel.JsonWebTokens, Microsoft.IdentityModel.Abstractions, Microsoft.Identity.Client, Microsoft.Graph.Core, Microsoft.Graph, Microsoft.Bcl.AsyncInterfaces, Microsoft.Management.Infrastructure.Runtime.Unix, Microsoft.Management.Infrastructure] (1.1.3, 5.64.0-preview, 3.0.1, 2.0.0, 8.18.0, 4.70.0, 4.0.1, 6.10.0, 8.0.0, 3.0.0) (dotnet)
+Microsoft [Microsoft.Exchange.WebServices.NETStandard, Microsoft.Graph.Beta, Microsoft.IO.RecyclableMemoryStream, Microsoft.Kiota.Serialization.Text, Microsoft.Kiota.Serialization.Multipart, Microsoft.Kiota.Serialization.Json, Microsoft.Kiota.Serialization.Form, Microsoft.Kiota.Http.HttpClientLibrary, Microsoft.Kiota.Authentication.Azure, Microsoft.Kiota.Abstractions, Microsoft.IdentityModel.Validators, Microsoft.IdentityModel.Tokens, Microsoft.IdentityModel.Protocols.OpenIdConnect, Microsoft.IdentityModel.Protocols, Microsoft.IdentityModel.Logging, Microsoft.IdentityModel.JsonWebTokens, Microsoft.IdentityModel.Abstractions, Microsoft.Identity.Client, Microsoft.Graph.Core, Microsoft.Graph, Microsoft.Bcl.AsyncInterfaces, Microsoft.Management.Infrastructure.Runtime.Unix, Microsoft.Management.Infrastructure] (1.1.3, 5.64.0-preview, 3.0.1, 2.0.0, 8.18.0, 4.93.0, 4.0.1, 6.10.0, 8.0.0, 3.0.0) (dotnet)
 RabbitMQ.Client [] (7.2.1) (dotnet)
 rabbitmq [] (4.3.4-1.el8) (os)
 runtimepack.Microsoft.NETCore.App.Runtime.linux [] (10.0.16) (dotnet)
